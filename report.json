@@ -1,0 +1,147 @@
+{
+  "engine": "hjbaard/SolidWorks-MCP",
+  "atlas": "新标准机械图图集(王静 2014)",
+  "parts": [
+    {
+      "key": "belt_pulley",
+      "title": "平带轮 LJTJ04.01",
+      "material": "HT150",
+      "note": "轮缘 phi180x86, 辐板 phi122(厚42), 轮毂 phi72(长70), 内孔 phi40H7 贯穿; 省略辐板 6xphi28 减重孔与外圆 R3-R5 圆角",
+      "steps": [
+        {
+          "step": "旋转成型",
+          "ok": true,
+          "volume_mm3": 1700116.8467872667
+        }
+      ],
+      "ok": true,
+      "mass": {
+        "volume_mm3": 1700116.8467872667,
+        "mass_kg": 12.24084129686832,
+        "density_kg_m3": 7200.0,
+        "surface_area_mm2": 129006.36072701127,
+        "center_of_mass_mm": [
+          0.0,
+          42.623589,
+          0.0
+        ],
+        "bounding_box_mm": {
+          "min_mm": [
+            -90.0,
+            0.0,
+            -90.0
+          ],
+          "max_mm": [
+            90.0,
+            86.0,
+            90.0
+          ],
+          "size_mm": [
+            180.0,
+            86.0,
+            180.0
+          ]
+        }
+      },
+      "files": {
+        "belt_pulley.SLDPRT": 109934,
+        "belt_pulley_iso.png": 186835,
+        "belt_pulley.STEP": 40215
+      }
+    },
+    {
+      "key": "slide_valve",
+      "title": "滑阀 LJTJ03.04",
+      "material": "45",
+      "note": "phi20f7 段长15, phi28 轴肩宽6, phi16f7 段至总长61, 右端 phi8.5 盲孔深14(对应 M10-6H 底孔); 省略 12 宽扁位、交叉孔与 C2 倒角",
+      "steps": [
+        {
+          "step": "旋转成型",
+          "ok": true,
+          "volume_mm3": 15654.94889191964
+        }
+      ],
+      "ok": true,
+      "mass": {
+        "volume_mm3": 15654.94889191964,
+        "mass_kg": 0.12289134880156916,
+        "density_kg_m3": 7850.0,
+        "surface_area_mm2": 5086.238506161875,
+        "center_of_mass_mm": [
+          -0.0,
+          24.828346,
+          0.0
+        ],
+        "bounding_box_mm": {
+          "min_mm": [
+            -14.0,
+            0.0,
+            -14.0
+          ],
+          "max_mm": [
+            14.0,
+            61.0,
+            14.0
+          ],
+          "size_mm": [
+            28.0,
+            61.0,
+            28.0
+          ]
+        }
+      },
+      "files": {
+        "slide_valve.SLDPRT": 81975,
+        "slide_valve_iso.png": 152551,
+        "slide_valve.STEP": 29115
+      }
+    },
+    {
+      "key": "handle",
+      "title": "手柄 LJTJ03.02",
+      "material": "35",
+      "note": "总长100, phi12js7 尾段6 + phi18 台阶13 + 束腰鼓形段(按图 R40.5/R55 折线近似) + phi32 球头; 省略 phi9 深25 内孔与 SR4.5 球端",
+      "steps": [
+        {
+          "step": "旋转成型",
+          "ok": true,
+          "volume_mm3": 43556.087746920086
+        }
+      ],
+      "ok": true,
+      "mass": {
+        "volume_mm3": 43556.087746920086,
+        "mass_kg": 0.34191528881332267,
+        "density_kg_m3": 7850.000000000001,
+        "surface_area_mm2": 7791.82781142238,
+        "center_of_mass_mm": [
+          -0.0,
+          61.631404,
+          0.0
+        ],
+        "bounding_box_mm": {
+          "min_mm": [
+            -16.0,
+            0.0,
+            -16.0
+          ],
+          "max_mm": [
+            16.0,
+            100.0,
+            16.0
+          ],
+          "size_mm": [
+            32.0,
+            100.0,
+            32.0
+          ]
+        }
+      },
+      "files": {
+        "handle.SLDPRT": 105851,
+        "handle_iso.png": 182894,
+        "handle.STEP": 43277
+      }
+    }
+  ]
+}

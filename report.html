@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>图集零件 → SolidWorks 建模对照</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --ink:#1a1d21; --ink-2:#5b6370; --ink-3:#8a929c;
+    --line:#e3e6ea; --accent:#1d6fe0; --ok:#0f8a5f; --warn:#b5651d;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:15px/1.65 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;}
+  .wrap{max-width:1040px;margin:0 auto;padding:36px 24px 64px}
+  h1{font-size:26px;margin:0 0 6px;letter-spacing:-.4px}
+  .sub{color:var(--ink-2);margin:0 0 26px;font-size:14px}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+  .chip{background:#eef2f8;color:#33415a;border-radius:999px;padding:5px 12px;font-size:12.5px}
+  .chip b{font-weight:600}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+        padding:22px 24px;margin-bottom:22px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+  .card h2{font-size:18px;margin:0 0 4px;display:flex;align-items:center;gap:10px}
+  .tag{font-size:11.5px;font-weight:600;color:#fff;background:var(--accent);
+       border-radius:6px;padding:2px 8px;letter-spacing:.3px}
+  .tag.g{background:var(--ok)}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:16px;align-items:start}
+  @media(max-width:760px){.row{grid-template-columns:1fr}}
+  .shot{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+  .shot img{display:block;width:100%;height:auto}
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  td,th{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--ink-3);font-weight:500;width:42%}
+  td.num{font-variant-numeric:tabular-nums;font-weight:600}
+  .note{margin-top:14px;padding:11px 14px;background:#fdf7ed;border-left:3px solid var(--warn);
+        border-radius:0 8px 8px 0;font-size:13px;color:#6b4a1f}
+  .note b{color:#8a5218}
+  footer{color:var(--ink-3);font-size:12.5px;margin-top:30px;border-top:1px solid var(--line);padding-top:16px}
+  code{background:#f1f3f6;padding:1px 5px;border-radius:4px;font-size:12.5px;
+       font-family:Consolas,"Courier New",monospace}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>图集零件 → SolidWorks 实体模型</h1>
+  <p class="sub">按《新标准机械图图集》（王静 编著，机械工业出版社 2014）的零件图，用脚本在 SOLIDWORKS 2024 里实际建模并出质量属性。</p>
+
+  <div class="meta">
+    <span class="chip">建模引擎 <b>hjbaard/SolidWorks-MCP</b>（GitHub 开源）</span>
+    <span class="chip">成功 <b>3 / 3</b></span>
+    <span class="chip">耗时 <b>约 1 分钟</b></span>
+    <span class="chip">产物 <b>1.9 MB</b>，全在 D 盘</span>
+  </div>
+
+  <!-- 1 -->
+  <div class="card">
+    <h2>平带轮 <span class="tag">LJTJ04.01</span> <span class="tag g">HT150</span></h2>
+    <div class="row">
+      <div class="shot"><img src="belt_pulley_iso.png" alt="平带轮"></div>
+      <div>
+        <table>
+          <tr><th>外形</th><td class="num">φ180 × 86 mm</td></tr>
+          <tr><th>辐板</th><td class="num">φ122，厚 42</td></tr>
+          <tr><th>轮毂</th><td class="num">φ72，长 70</td></tr>
+          <tr><th>内孔</th><td class="num">φ40H7 贯穿</td></tr>
+          <tr><th>体积</th><td class="num">1 700 117 mm³</td></tr>
+          <tr><th>质量</th><td class="num">12.241 kg（密度 7200）</td></tr>
+          <tr><th>包围盒实测</th><td class="num">180 × 86 × 180 ✓</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="note"><b>简化：</b>辐板上的 6×φ28 减重孔、外圆 R3–R5 圆角、φ8 与 M6-6H 径向螺孔未做。</div>
+  </div>
+
+  <!-- 2 -->
+  <div class="card">
+    <h2>滑阀 <span class="tag">LJTJ03.04</span> <span class="tag g">45</span></h2>
+    <div class="row">
+      <div class="shot"><img src="slide_valve_iso.png" alt="滑阀"></div>
+      <div>
+        <table>
+          <tr><th>总长</th><td class="num">61 mm</td></tr>
+          <tr><th>左段</th><td class="num">φ20f7，长 15</td></tr>
+          <tr><th>轴肩</th><td class="num">φ28，宽 6</td></tr>
+          <tr><th>右段</th><td class="num">φ16f7</td></tr>
+          <tr><th>右端内孔</th><td class="num">φ8.5，深 14（M10 底孔）</td></tr>
+          <tr><th>体积</th><td class="num">15 655 mm³</td></tr>
+          <tr><th>质量</th><td class="num">0.123 kg（密度 7850）</td></tr>
+          <tr><th>包围盒实测</th><td class="num">28 × 61 × 28 ✓</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="note"><b>简化：</b>12 宽扁位（B 向断面）、交叉孔、C2 倒角未做；M10-6H 螺纹按底孔建。</div>
+  </div>
+
+  <!-- 3 -->
+  <div class="card">
+    <h2>手柄 <span class="tag">LJTJ03.02</span> <span class="tag g">35</span></h2>
+    <div class="row">
+      <div class="shot"><img src="handle_iso.png" alt="手柄"></div>
+      <div>
+        <table>
+          <tr><th>总长</th><td class="num">100 mm</td></tr>
+          <tr><th>尾段</th><td class="num">φ12js7，长 6</td></tr>
+          <tr><th>台阶</th><td class="num">φ18，长 13</td></tr>
+          <tr><th>鼓形段</th><td class="num">R40.5 / R55 折线近似</td></tr>
+          <tr><th>球头</th><td class="num">最大 φ32</td></tr>
+          <tr><th>体积</th><td class="num">43 556 mm³</td></tr>
+          <tr><th>质量</th><td class="num">0.342 kg（密度 7850）</td></tr>
+          <tr><th>包围盒实测</th><td class="num">32 × 100 × 32 ✓</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="note"><b>简化：</b>φ9 深 25 内孔、SR4.5 球端未做；鼓形段用折线近似，表面有棱线，不是光滑曲面。</div>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:16px">怎么改</h2>
+    <p style="margin:8px 0 0;font-size:14px;color:var(--ink-2)">
+      零件形状由 <code>atlas_parts.py</code> 里的 <code>profile</code> 点列决定，每个点是
+      <code>[半径 r, 轴向位置 z]</code>（毫米），改完重跑就出新零件。
+    </p>
+  </div>
+
+  <footer>
+    模型文件：<code>.SLDPRT</code>（SolidWorks 原生，可继续改）＋ <code>.STEP</code>（中性格式，任何三维软件可读）。<br>
+    原书及扫描图纸版权归作者与出版社所有，本页只收录据此自行生成的模型，不含扫描件。
+  </footer>
+</div>
+</body>
+</html>
