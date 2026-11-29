@@ -1,0 +1,130 @@
+{
+  "engine": "hjbaard/SolidWorks-MCP",
+  "atlas": "新标准机械图图集(王静 2014)",
+  "parts": [
+    {
+      "key": "fork",
+      "title": "拨叉 LJTJ05.01",
+      "material": "HT200",
+      "note": "俯视轮廓(左端套筒 phi44/phi27 + 臂 + 右端叉头 phi30, 叉口宽11开到圆心)拉伸12, 挖 phi27 中心孔。简化: 统一厚度12(原图左端套筒厚10, 右端叉头较厚), 省略右端 phi15 横向孔/phi5 斜孔/R27 束腰过渡/未注圆角 R2-R4",
+      "steps": [
+        {
+          "step": "轮廓拉伸",
+          "ok": true,
+          "volume_mm3": 29906.46624469163
+        },
+        {
+          "step": "孔 27",
+          "ok": true,
+          "volume_mm3": 23035.803111290745
+        }
+      ],
+      "ok": true,
+      "mass": {
+        "volume_mm3": 23035.80311129074,
+        "mass_kg": 0.1681613627124224,
+        "density_kg_m3": 7300.0,
+        "surface_area_mm2": 9906.096478611997,
+        "center_of_mass_mm": [
+          46.916973,
+          0.009656,
+          6.0
+        ],
+        "bounding_box_mm": {
+          "min_mm": [
+            -22.0,
+            -21.95,
+            0.0
+          ],
+          "max_mm": [
+            133.9563,
+            21.9481,
+            12.0
+          ],
+          "size_mm": [
+            155.9563,
+            43.8981,
+            12.0
+          ]
+        }
+      },
+      "files": {
+        "fork.SLDPRT": 157061,
+        "fork_iso.png": 251140,
+        "fork.STEP": 170807
+      }
+    },
+    {
+      "key": "cylinder_block",
+      "title": "缸体 LJTJ06.01",
+      "material": "HT150",
+      "note": "横截面(phi70 圆筒 + 宽50高12底座)拉伸95, 挖 phi52 主孔 + 4xphi9 螺栓孔(分布圆 phi60)。简化: 内腔阶梯孔 phi55/phi40、顶面 2xM12x1.25 螺纹孔、侧面方腔 25x10 与 phi8 交叉孔、6xM6 深14、2xphi4 销孔、phi15 沉孔均未做",
+      "steps": [
+        {
+          "step": "轮廓拉伸",
+          "ok": true,
+          "volume_mm3": 403359.54532505
+        },
+        {
+          "step": "孔 52",
+          "ok": true,
+          "volume_mm3": 201606.46511151353
+        },
+        {
+          "step": "孔 9",
+          "ok": true,
+          "volume_mm3": 195685.43914884955
+        },
+        {
+          "step": "孔 9",
+          "ok": true,
+          "volume_mm3": 189764.4131861854
+        },
+        {
+          "step": "孔 9",
+          "ok": true,
+          "volume_mm3": 183843.38722352136
+        },
+        {
+          "step": "孔 9",
+          "ok": true,
+          "volume_mm3": 177922.36126085726
+        }
+      ],
+      "ok": true,
+      "mass": {
+        "volume_mm3": 177922.3612608573,
+        "mass_kg": 1.2810410010781725,
+        "density_kg_m3": 7200.000000000001,
+        "surface_area_mm2": 50319.53382209985,
+        "center_of_mass_mm": [
+          0.0,
+          32.124833,
+          47.5
+        ],
+        "bounding_box_mm": {
+          "min_mm": [
+            -34.9502,
+            0.0,
+            0.0
+          ],
+          "max_mm": [
+            34.9502,
+            75.0,
+            95.0
+          ],
+          "size_mm": [
+            69.9004,
+            75.0,
+            95.0
+          ]
+        }
+      },
+      "files": {
+        "cylinder_block.SLDPRT": 189768,
+        "cylinder_block_iso.png": 255188,
+        "cylinder_block.STEP": 118111
+      }
+    }
+  ]
+}
