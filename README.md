@@ -16,6 +16,12 @@
 
 包围盒已核对：平带轮 180×86×180，滑阀 28×61×28，手柄 32×100×32，与图纸总尺寸一致。
 
+| 平带轮 LJTJ04.01 | 滑阀 LJTJ03.04 | 手柄 LJTJ03.02 |
+|:---:|:---:|:---:|
+| ![平带轮等轴测](belt_pulley_iso.png) | ![滑阀等轴测](slide_valve_iso.png) | ![手柄等轴测](handle_iso.png) |
+
+> 点开任一 `.png` 可看原图；`report-standalone.html` 需下载后本地打开（GitHub 不渲染 HTML）。
+
 ## 文件说明
 
 ```
